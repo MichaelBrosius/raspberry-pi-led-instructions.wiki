@@ -8,5 +8,5 @@ Now it is time to attach the wiring. Open up the black T-shaped piece with spike
   
 
 
-in conclusion, the raspberry pi, receiving a great deal of press coverage. it has captured the curiosity of tech journalists around the world due to a combination of its purpose, capabilities, and it is very useful too. the raspberry pi is a small barebones computer developed to providing low-cost computers and free software to students. it is a tool to foster computer science education. it does make for a cheap secondary computer which could be useful for researching solutions as well.
+In conclusion, the raspberry pi, receiving a great deal of press coverage. it has captured the curiosity of tech journalists around the world due to a combination of its purpose, capabilities, and it is very useful too. the raspberry pi is a small barebones computer developed to providing low-cost computers and free software to students. it is a tool to foster computer science education. it does make for a cheap secondary computer which could be useful for researching solutions as well.
 
