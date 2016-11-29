@@ -25,17 +25,15 @@ Now it is time to attach the wiring. Open up the black T-shaped piece with spike
 In conclusion, the raspberry pi received a great deal of press coverage. It captured the curiosity of tech journalists around the world due to a combination of its purpose, capabilities, and usefulness. The raspberry pi is a small barebones computer developed to provide low-cost computers and free software to students. It is a tool to foster computer science education. It also makes for a cheap secondary computer which could be useful for researching solutions.
 
 The light was steadily lit when it came on.
+
 FAQ
 
 Q:     Do you need to replace the battery?
-
 A:     No, the raspberry pi connects to power from the wall.
 
 Q:     What other factors would help sustainably lit up the LED light?
-
 A:     Lighting it up with a solar panel is a very sustainable option.
 
 Q:     What would be the main issue if the LED light does not light up?
-
 A:     The T cobbler could be off place of the +/- signs, or the LED light could be backwards.
 
