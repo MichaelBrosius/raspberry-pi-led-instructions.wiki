@@ -26,9 +26,16 @@ In conclusion, the raspberry pi received a great deal of press coverage. It capt
 
 The light was steadily lit when it came on.
 FAQ
+
 Q:     Do you need to replace the battery?
+
 A:     No, the raspberry pi connects to power from the wall.
+
 Q:     What other factors would help sustainably lit up the LED light?
+
 A:     Lighting it up with a solar panel is a very sustainable option.
+
 Q:     What would be the main issue if the LED light does not light up?
+
 A:     The T cobbler could be off place of the +/- signs, or the LED light could be backwards.
+
